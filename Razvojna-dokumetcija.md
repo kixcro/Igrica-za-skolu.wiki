@@ -1,1 +1,2 @@
 Ovdje će se nalaziti dokumentacija vezna uz razvoj igrice od ideje do realizacije. Opisivat će se procesi izrade i dizajniranja likova i drugih dijelova igre u programu Aseprite i idejnom dizajnu likova, razina i ostalih mehanika igre.
+## Likovi igre (_characters_)
