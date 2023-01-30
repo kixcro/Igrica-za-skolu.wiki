@@ -18,3 +18,4 @@ U ovom dijelu, opisivat će se likovi. Dogovor razvojnog tima je bio da što god
 #### Medvjed (I.Ć. - 4. razred)
 #### Čarobnjak (L.R. - 4. razred)
 #### Orao (K.D. - Učiteljica)
+Orao Marko živi s obitelji na najvišem boru u šumi. Ima pero na glavi koje označava pripadnost kraljevskoj obitelji. Ima dvije vrste perja na svojem tijelu: sivo perje za nisko letenje i crveno perje za visoko letenje. Čarobnjak mu je ukrao pera za visoki let i traži od Ane da vrati njegova pera kako bi spasila njegovu obitelj, jer sve dok čarobnjak ima njegova pera, može doletjeti do visokih borova gdje živi njegova obitelj i narod. Kako bi Ani pomogao, daje joj zadnje perje koje ima za visoki let kako bi preletjela 'Visoke Stijene' i došla do čarobnjakove kolibe. Na Marka nailazi na kraju svojeg putovanja.
