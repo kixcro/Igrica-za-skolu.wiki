@@ -1,5 +1,5 @@
 Ovdje će se nalaziti dokumentacija vezna uz razvoj igrice od ideje do realizacije. Opisivat će se procesi izrade i dizajniranja likova i drugih dijelova igre u programu Aseprite i idejnom dizajnu likova, razina i ostalih mehanika igre.
-## Likovi igre (_Characters_)
+## 1. Likovi igre (_Characters_)
 U ovom dijelu dokumentacije nalaze se informacije vezane uz likove koji će se pojavljivati u igrici. Učenici koji su raspoređeni po različitim likovima bit će navedeni u tablici ispod, i radi zaštite podataka, imenovani inicijalima.
 | Učenik | Razred | Lik (_Character_) |
 | --- | --- | --- |
@@ -9,3 +9,7 @@ U ovom dijelu dokumentacije nalaze se informacije vezane uz likove koji će se p
 | I.Ć. | 4. | Medvjed |
 | L.R. | 4. | Čarobnjak |
 | K.D. | Učiteljica | Orao |
+
+### 1.1. Opisi likova
+U ovom dijelu, opisivat će se likovi. Dogovor razvojnog tima je bio da što god osoba zadužena za izradu lika odluči u slučaju svog lika, nitko drugi ne može promijeniti. S obzirom da učiteljica piše završnu dokumentaciju razvoja igrice, jedino što je promijenjeno u opisu likova su greške u tekstu učenika i slično.
+#### Otac (M.Ć. - 2. razred)
