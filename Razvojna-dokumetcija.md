@@ -13,3 +13,8 @@ U ovom dijelu dokumentacije nalaze se informacije vezane uz likove koji će se p
 ### 1.1. Opisi likova
 U ovom dijelu, opisivat će se likovi. Dogovor razvojnog tima je bio da što god osoba zadužena za izradu lika odluči u slučaju svog lika, nitko drugi ne može promijeniti. S obzirom da učiteljica piše završnu dokumentaciju razvoja igrice, jedino što je promijenjeno u opisu likova su greške u tekstu učenika i slično.
 #### Otac (M.Ć. - 2. razred)
+#### Kornjača (A.F. - 2. razred)
+#### Majka (E.H. - 2. razred)
+#### Medvjed (I.Ć. - 4. razred)
+#### Čarobnjak (L.R. - 4. razred)
+#### Orao (K.D. - Učiteljica)
